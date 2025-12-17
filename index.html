@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever with Akshu 💖</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: radial-gradient(circle at top, #ffe6f2, #e6f7ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    padding: 20px;
+    position: relative;
+}
+
+/* Floating Cute Elements */
+.floating-bg span {
+    position: absolute;
+    font-size: 1.8rem;
+    opacity: 0.6;
+    animation: floatCute linear infinite;
+}
+
+@keyframes floatCute {
+    from { transform: translateY(110vh) scale(0.8) rotate(0deg); }
+    to { transform: translateY(-120vh) scale(1.1) rotate(360deg); }
+}
+
+/* Container */
+.container {
+    max-width: 680px;
+    background: rgba(255,255,255,0.97);
+    padding: 35px 28px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(255, 105, 180, 0.25);
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 2s ease;
+}
+
+/* Heading */
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.6rem;
+    color: #e6398f;
+    margin-bottom: 20px;
+    animation: heartbeat 2.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* Paragraphs */
+p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+/* Cute divider */
+.divider {
+    font-size: 1.4rem;
+    margin: 15px 0;
+    color: #ff85c1;
+}
+
+/* Envelope */
+.envelope {
+    width: 210px;
+    height: 130px;
+    margin: 30px auto;
+    background: linear-gradient(135deg, #ffb6c1, #ffe4ec);
+    border-radius: 14px 14px 0 0;
+    cursor: pointer;
+    perspective: 1200px;
+    box-shadow: 0 10px 25px rgba(255,105,180,0.35);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.envelope::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    height: 60%;
+    background: linear-gradient(135deg, #fff0f6, #ffb6c1);
+    clip-path: polygon(0 0, 50% 100%, 100% 0);
+    transform-origin: top;
+    transition: transform 0.9s ease;
+}
+
+.envelope.open::before {
+    transform: rotateX(180deg);
+}
+
+/* Message */
+.message {
+    opacity: 0;
+    margin-top: 40px;
+    padding: 25px;
+    background: #fff;
+    border-radius: 18px;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #e6398f;
+    line-height: 2;
+    box-shadow: 0 0 25px rgba(255,105,180,0.4);
+    transition: opacity 1s ease;
+}
+
+.envelope.open + .message {
+    opacity: 1;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 15px rgba(255,105,180,0.4); }
+    to { box-shadow: 0 0 30px rgba(255,105,180,0.8); }
+}
+
+/* Footer */
+footer {
+    margin-top: 55px;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Fade animation */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    h1 { font-size: 2.2rem; }
+    p { font-size: 1rem; }
+    .message { font-size: 1rem; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating Love -->
+<div class="floating-bg">
+    <span style="left:5%; animation-duration:22s;">💖</span>
+    <span style="left:15%; animation-duration:28s;">🌸</span>
+    <span style="left:30%; animation-duration:24s;">❤️</span>
+    <span style="left:45%; animation-duration:26s;">✨</span>
+    <span style="left:60%; animation-duration:30s;">🌷</span>
+    <span style="left:75%; animation-duration:23s;">💞</span>
+    <span style="left:88%; animation-duration:29s;">🌹</span>
+</div>
+
+<div class="container">
+
+    <h1>4 Years & 2 Months  
+    <br>50 Months of Us 💖</h1>
+
+    <div class="divider">✿ ✿ ✿</div>
+
+    <p>My sweetest Akshu 💕</p>
+
+    <p>
+        Loving you feels like breathing — effortless, natural, and necessary.
+        These 50 months have been my favorite chapter of life.
+        Your smile softens my soul, your presence feels like home,
+        and your love is the safest place my heart has ever known.
+    </p>
+
+    <p>
+        No matter where life takes us, I promise to hold your hand,
+        to choose you every single day,
+        and to love you in all the quiet and loud moments of life.
+        You are my forever, my always. 🌸
+    </p>
+
+    <div class="divider">♡ ♡ ♡</div>
+
+    <p style="color:#999;">Tap the envelope, my love 💌</p>
+
+    <div class="envelope" onclick="openEnvelope()"></div>
+
+    <div class="message">
+        Sorry har ek chiz ke liye 🥺<br>
+        Jaan ho meri — tumhe pata hai<br>
+        tum hi ho sab kuch ❤️<br><br>
+        I LOVE YOU  
+        FOREVER & ALWAYS 💖
+    </div>
+
+    <footer>Created with all my heart, just for you 💞</footer>
+</div>
+
+<script>
+function openEnvelope() {
+    const envelope = document.querySelector('.envelope');
+    if (!envelope.classList.contains('open')) {
+        envelope.classList.add('open');
+    }
+}
+</script>
+
+</body>
+</html>
